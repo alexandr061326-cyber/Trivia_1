@@ -1,0 +1,116 @@
+:root {
+    --ink: #10121d;
+    --pink: #ff3d81;
+    --cyan: #53d7ff;
+    --purple: #735cff;
+    --paper: #fff9fc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-content: center;
+    padding: 24px;
+    color: var(--ink);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    text-align: center;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 61, 129, 0.25) 0 5%, transparent 6%),
+        radial-gradient(circle at 85% 80%, rgba(83, 215, 255, 0.3) 0 7%, transparent 8%),
+        linear-gradient(135deg, #15172b, #3a1c52);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+h1,
+h2,
+input,
+button,
+#resultado {
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    margin: 0 0 20px;
+    color: white;
+    font-size: clamp(2.8rem, 9vw, 5rem);
+    line-height: 1;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow:
+        4px 4px 0 var(--pink),
+        8px 8px 0 var(--purple);
+}
+
+h2 {
+    max-width: 600px;
+    margin: 18px auto;
+    color: white;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.45);
+}
+
+input {
+    width: min(420px, 90vw);
+    padding: 15px 18px;
+    border: 3px solid var(--cyan);
+    border-radius: 14px;
+    outline: none;
+    color: var(--ink);
+    background: var(--paper);
+    font-size: 1.1rem;
+    box-shadow: 6px 6px 0 rgba(83, 215, 255, 0.3);
+}
+
+input:focus {
+    border-color: var(--pink);
+    box-shadow: 6px 6px 0 rgba(255, 61, 129, 0.35);
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 14px 24px;
+    border: 3px solid white;
+    border-radius: 999px;
+    color: white;
+    background: var(--pink);
+    font-size: 1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 5px 5px 0 var(--purple);
+    transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 8px 8px 0 var(--purple);
+}
+
+button:active {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0 var(--purple);
+}
+
+#resultado {
+    margin-top: 24px;
+    padding: 10px 18px;
+    border: 2px solid white;
+    border-radius: 12px;
+    background: rgba(16, 18, 29, 0.75);
+}
