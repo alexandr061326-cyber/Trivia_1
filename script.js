@@ -9,10 +9,10 @@ function verificarRespuesta(){
         // cambiamos el fondo del body a verde para indicar que la respuesta es correcta
         document.body.style.background = "green";
 
-        document.getElementById("resultado").textContent = "¡Correcto! + 10 puntos";
+        document.getElementById("resultado").textContent = "¡Correcto! la respuesta es tanjiro";
     }
     else{
-        alert("Incorrecto. La respuesta correcta es tanjiro");
+        alert("Incorrecto. La respuesta correcta es tanjiro, deverias ver mas anime");
         // cambiamos el fondo del body a rojo para indicar que la respuesta es incorrecta
         document.body.style.background = "red";
 
